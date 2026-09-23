@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://100yaofang.com/sitemap.xml

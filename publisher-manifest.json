@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "79168c87cbfbeebe7b68f432",
+  "owner": "wan9900",
+  "repo": "page-5b9b991ca5f024376f02501c",
+  "title": "Mitce",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5b9b991ca5f024376f02501c",
+      "a": "Mitce",
+      "b": "机场官网线路发布页",
+      "entity": "Mitce",
+      "brand": "Mitce",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b2222f0f71581ceec530929c0523b2fd7a4210deb7a55b0bdc2ff76c162632b3",
+      "content": {
+        "primary_entity": "Mitce",
+        "keyword1": "Mitce",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择对应客户端，参照订阅配置完成连接。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好设备与套餐，开始连接。",
+          "AI_CLOSING_TITLE": "选择适合的套餐",
+          "AI_DESCRIPTION": "，Mitce 提供基础版、旗舰版与团队版三档订阅，覆盖每月 100GB 至 1000GB 流量和 3 至 20 台设备同时在线的需求。旗舰版支持 5 台设备与 IPLC 专线游戏加速优化，团队版面向多设备与定制路由场景。按年付费可节省两个月费用，客户端地址和购买链接由程序填写，配置时参照对应客户端文档导入订阅。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备同时在线；旗舰版每月 300GB，支持 5 台设备；团队版每月 1000GB，支持 20 台设备。流量按月重置，适合不同使用强度。",
+          "AI_FAQ_ANSWER_2": "在 Mitce 账户内可查看当前套餐的在线设备数量上限，超出后需要升级套餐。旗舰版与团队版支持更多设备，适合手机、平板和电脑同时使用。",
+          "AI_FAQ_ANSWER_3": "按年付比按月付节省两个月费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。需要长期使用可选年付方式，短期体验按月付费即可。",
+          "AI_FAQ_ANSWER_4": "旗舰版支持全节点原生流媒体解锁和 IPLC 专线游戏加速优化，适合追剧和游戏场景。基础版可解锁基础流媒体，团队版提供 VIP 专属高带宽节点。",
+          "AI_FAQ_ANSWER_5": "先确认设备数量和每月流量需求，再选择对应套餐。单设备轻量使用选基础版，多设备游戏或流媒体选旗舰版，企业多设备定制路由选团队版。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐的流量和设备数有什么区别？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数不够用怎么办？",
+          "AI_FAQ_QUESTION_3": "按年付和按月付如何选择？",
+          "AI_FAQ_QUESTION_4": "哪档套餐更适合流媒体和游戏？",
+          "AI_FAQ_QUESTION_5": "如何根据使用场景挑选套餐？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "结合设备数量与订阅周期，选择最贴近使用场景的套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备",
+          "AI_FEATURE_TEXT_1": "从每月 100GB 到 1000GB，按使用强度选基础版、旗舰版或团队版。",
+          "AI_FEATURE_TEXT_2": "支持 3 至 20 台设备同时在线，多设备共享同一订阅。",
+          "AI_FEATURE_TEXT_3": "按月付费灵活，按年付节省两个月，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "多设备在线",
+          "AI_FEATURE_TITLE_3": "灵活计费周期",
+          "AI_GUIDE_INTRO": "从选择服务到导入订阅，按设备文档完成配置。",
+          "AI_GUIDE_TITLE": "订阅使用步骤",
+          "AI_HERO_INTRO": "Mitce 提供基础版、旗舰版与团队版三档海外加速订阅，每月流量从 100GB 到 1000GB，支持多台设备同时在线，按年付费可节省两个月费用。",
+          "AI_HERO_SUBTITLE": "多档订阅覆盖日常与团队需求",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB 流量",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "按年付费节省两个月费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别 ¥150、¥350、¥850。对比流量、设备数和节点权益，选择适合的档位。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量和每月流量，从基础版、旗舰版或团队版中确定合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数与节点权益，确认满足使用场景。",
+          "AI_STEP_TEXT_3": "参照对应客户端的订阅配置文档，导入订阅地址完成连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "Mitce 订阅套餐"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "100yaofang.com",
+    "host": "100yaofang.com"
+  },
+  "file_hashes": {
+    "index.html": "e390e01963c752c2dbd7f3b0f5d0fe361906255b62a0f1a49b22534b242cbc8b",
+    "sitemap.xml": "6bb372ee9ecbb33f83dd20abf8884550241cbac4fb386e75f0966948de9cabbe",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "530541acc01dd0d316cb34845116192eadf7c4abdaff6e8c95f2497ad98cdaae",
+    "robots.txt": "149fab7d67027902077491782be17d1f3c343ca94dfa8c2e7656e32aa76ad0b8",
+    "ccddfcfc96ba3993b0ed4505c4400ee7.txt": "16d8d1f984e06e36ccec963b6d5567b2022697b4f4025e3a000f7c409611c085"
+  },
+  "revision": "7488413fec2e1c18e37fedb66c4045c7afd5ff661e1c103fe37ba733b2996b2c"
+}
